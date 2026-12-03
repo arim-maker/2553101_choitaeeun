@@ -361,9 +361,12 @@ MonoBehaviour:
   hitFrames:
   - {fileID: 21300000, guid: 8b675f076ab9e1446925d48fe3c7f467, type: 3}
   - {fileID: 21300000, guid: 019310e61a4b4fc498a517e2997f9ed7, type: 3}
+  - {fileID: 21300000, guid: 24f27ed96a0ed12449d7d070b0b22e3e, type: 3}
   deathFrames:
   - {fileID: 21300000, guid: 53512576c609c6c44b228067db1d37ae, type: 3}
   - {fileID: 21300000, guid: 4171b6ea9cb5b7b44abb9a172329f487, type: 3}
+  - {fileID: 21300000, guid: 7610e44210efa7b48b2df577881f018a, type: 3}
+  - {fileID: 21300000, guid: 6c4f3a14cc7481047bbab48dd9109044, type: 3}
   reverseWalkFrameOrder: 1
   idleFrameTimes: []
   walkFrameTimes: []
