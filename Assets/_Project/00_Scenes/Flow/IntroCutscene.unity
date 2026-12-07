@@ -1272,6 +1272,8 @@ MonoBehaviour:
     video: {fileID: 0}
   - image: {fileID: 21300000, guid: 5fe7cb8b409cb684da25337ad6a98140, type: 3}
     video: {fileID: 0}
+  - image: {fileID: 21300000, guid: 46903f3a455266b4db44e87cdc757786, type: 3}
+    video: {fileID: 0}
   prevButtonObject: {fileID: 757331505}
   nextSceneName: BackgroundTest
 --- !u!4 &1646451967
