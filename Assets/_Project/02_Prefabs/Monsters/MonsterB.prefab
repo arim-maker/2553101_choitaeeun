@@ -387,6 +387,9 @@ MonoBehaviour:
   attack2EffectRenderer: {fileID: 2680925471173150453}
   attack2EffectFrames:
   - {fileID: 21300000, guid: d6759c0dd4348ef43be48615c9292674, type: 3}
+  - {fileID: 21300000, guid: 0845730eccfdba442b0c30b0b11d1718, type: 3}
+  - {fileID: 21300000, guid: 6a08dce2c91df4e4e8b08438e98e8291, type: 3}
+  - {fileID: 21300000, guid: cfcca91f464e8b84393b476a16e2e55f, type: 3}
   attack2EffectStartFrame: 3
   attack2EffectOffset: {x: -2.3, y: 2.2, z: 0}
   attack2EffectScale: {x: 1.05, y: 1.46, z: 1}
