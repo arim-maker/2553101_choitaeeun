@@ -399,7 +399,7 @@ MonoBehaviour:
     volume: 1
     pitchVariance: 0.05
   attack2Sfx:
-    clip: {fileID: 8300000, guid: 1380352a3e2d4ce4da50b9d9bafe2aab, type: 3}
+    clip: {fileID: 8300000, guid: a069352e24e78994392436400936902f, type: 3}
     volume: 1
     pitchVariance: 0.05
   hitSfx:
